@@ -1,0 +1,54 @@
+{
+  "model": "proposed",
+  "split": "test",
+  "n_examples": 854,
+  "accuracy": 0.9648711943793911,
+  "macro_f1": 0.943133895039642,
+  "spam_precision": 1.0,
+  "spam_recall": 0.8314606741573034,
+  "spam_f1": 0.9079754601226994,
+  "ham_f1": 0.9782923299565847,
+  "fit_seconds": 2.108933999999863,
+  "predict_seconds": 0.39338649999990594,
+  "confusion_labels": [
+    "ham",
+    "spam"
+  ],
+  "confusion_matrix": [
+    [
+      676,
+      0
+    ],
+    [
+      30,
+      148
+    ]
+  ],
+  "classification_report": {
+    "ham": {
+      "precision": 0.9575070821529745,
+      "recall": 1.0,
+      "f1-score": 0.9782923299565847,
+      "support": 676.0
+    },
+    "spam": {
+      "precision": 1.0,
+      "recall": 0.8314606741573034,
+      "f1-score": 0.9079754601226994,
+      "support": 178.0
+    },
+    "accuracy": 0.9648711943793911,
+    "macro avg": {
+      "precision": 0.9787535410764873,
+      "recall": 0.9157303370786517,
+      "f1-score": 0.943133895039642,
+      "support": 854.0
+    },
+    "weighted avg": {
+      "precision": 0.9663639198306918,
+      "recall": 0.9648711943793911,
+      "f1-score": 0.963636120553269,
+      "support": 854.0
+    }
+  }
+}

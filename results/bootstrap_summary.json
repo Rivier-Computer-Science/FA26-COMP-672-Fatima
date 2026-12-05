@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "iterations": 5000,
+  "valid_iterations": 5000,
+  "excluded_iterations": 0,
+  "resampling_unit": "message group",
+  "test_groups": 705,
+  "confidence_level": 0.95,
+  "method": "paired percentile bootstrap",
+  "observed_difference": 0.04717872934763423,
+  "ci_lower": 0.0350695086909531,
+  "ci_upper": 0.11540388105095828,
+  "minimum_meaningful_gain": 0.02,
+  "point_estimate_meets_criterion": true
+}
