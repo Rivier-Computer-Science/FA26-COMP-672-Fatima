@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "word_tfidf": {
+    "lowercase": true,
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "token_pattern": "(?u)\\b\\w+\\b",
+    "min_df": 2,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "use_idf": true,
+    "smooth_idf": true
+  },
+  "logistic_regression": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "primary_metric": "macro_f1",
+  "minimum_meaningful_gain": 0.02,
+  "training_rows": 3546,
+  "development_rows": 759,
+  "word_feature_count": 9407,
+  "test_data_used": false
+}
