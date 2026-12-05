@@ -1,0 +1,30 @@
+{
+  "raw_lines": 5574,
+  "invalid_rows": 0,
+  "conflicting_label_rows_removed": 0,
+  "normalized_duplicate_rows_removed": 415,
+  "source_url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+  "raw_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "seed": 42,
+  "similarity_threshold": 0.85,
+  "clean_rows": 5159,
+  "groups": 4840,
+  "cross_split_groups": 0,
+  "split_counts": {
+    "train": {
+      "ham": 3164,
+      "spam": 382,
+      "total": 3546
+    },
+    "dev": {
+      "ham": 677,
+      "spam": 82,
+      "total": 759
+    },
+    "test": {
+      "ham": 676,
+      "spam": 178,
+      "total": 854
+    }
+  }
+}
