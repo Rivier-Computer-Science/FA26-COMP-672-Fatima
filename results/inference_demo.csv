@@ -1,0 +1,17 @@
+case,input_text,model,status,prediction,spam_probability,recognized_features,warning
+normal_ham,"Hi, I will meet you after class tomorrow.",baseline,classified,ham,0.034553257929417616,12,
+normal_ham,"Hi, I will meet you after class tomorrow.",proposed,classified,ham,0.024834865011010555,123,
+promotional_spam,Congratulations! Claim your free cash reward now!,baseline,classified,spam,0.651970212425659,9,
+promotional_spam,Congratulations! Claim your free cash reward now!,proposed,classified,spam,0.6941894526512251,136,
+modified_spelling,Cl4im your fr33 pr1ze today!,baseline,classified,ham,0.228216743196617,2,
+modified_spelling,Cl4im your fr33 pr1ze today!,proposed,classified,ham,0.19579622245358425,42,
+empty,,baseline,abstained,,,0,Empty message: enter some text.
+empty,,proposed,abstained,,,0,Empty message: enter some text.
+spaces_only,   ,baseline,abstained,,,0,Empty message: enter some text.
+spaces_only,   ,proposed,abstained,,,0,Empty message: enter some text.
+punctuation_only,!!!,baseline,abstained,,,0,No letters or digits: enter a meaningful message.
+punctuation_only,!!!,proposed,abstained,,,0,No letters or digits: enter a meaningful message.
+unfamiliar_text,qzxwvjkl,baseline,abstained,,,0,No recognized features for this model.
+unfamiliar_text,qzxwvjkl,proposed,abstained,,,0,No recognized features for this model.
+numbers_and_symbols,12345 @ # $,baseline,abstained,,,0,No recognized features for this model.
+numbers_and_symbols,12345 @ # $,proposed,classified,ham,0.05438353714417595,8,
