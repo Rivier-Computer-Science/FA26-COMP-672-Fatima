@@ -1,0 +1,5 @@
+outcome,true_label,n_examples
+both_correct,ham,676
+both_correct,spam,126
+both_wrong,spam,30
+recovered,spam,22

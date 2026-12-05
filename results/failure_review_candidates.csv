@@ -1,0 +1,9 @@
+example_id,group_id,outcome,true_label,baseline_prediction,proposed_prediction,baseline_spam_probability,proposed_spam_probability,word_token_count,unknown_token_count,unknown_fraction,vocabulary_subset
+sms_00532,sms_00012,both_wrong,spam,ham,ham,0.26642193829886224,0.4575610920255337,24,10,0.4166666666666667,high_unfamiliar
+sms_02771,sms_02771,both_wrong,spam,ham,ham,0.2285053461453179,0.20386778112005943,29,8,0.27586206896551724,high_unfamiliar
+sms_03303,sms_03303,both_wrong,spam,ham,ham,0.22583900049500627,0.15684715563494014,8,5,0.625,high_unfamiliar
+sms_00908,sms_00908,recovered,spam,ham,spam,0.4581669209958017,0.5603822772238313,26,10,0.38461538461538464,high_unfamiliar
+sms_03549,sms_03549,recovered,spam,ham,spam,0.37856055846120784,0.5012317439692024,30,11,0.36666666666666664,high_unfamiliar
+sms_00115,sms_00115,recovered,spam,ham,spam,0.4357561817376626,0.5892927033251718,27,3,0.1111111111111111,lower_unfamiliar
+sms_00133,sms_00133,both_correct,ham,ham,ham,0.1719115847488259,0.10901401935519223,6,2,0.3333333333333333,high_unfamiliar
+sms_00096,sms_00096,both_correct,spam,spam,spam,0.6245443648373418,0.710472564313996,29,10,0.3448275862068966,high_unfamiliar
